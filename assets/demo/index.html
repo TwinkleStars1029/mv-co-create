@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>MV 分段共創 · Demo 範本</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <p class="eyebrow">MV 分段共創 <span>／</span> DEMO</p>
+      <span id="duration-badge" class="badge">段落預覽</span>
+    </header>
+    <section class="intro" aria-labelledby="title">
+      <p class="section-label">這次一起決定</p>
+      <h1 id="title">正在準備預覽</h1>
+      <p id="question" class="question"></p>
+      <p id="context" class="context"></p>
+    </section>
+
+    <div class="workspace">
+      <section class="player" aria-label="段落預覽播放器">
+        <div class="preview-top"><span>段落試看</span><span id="current-name"></span></div>
+        <div id="stage" class="stage" tabindex="0" aria-label="動畫預覽，空白鍵播放或暫停，左右方向鍵調整進度"></div>
+        <div class="transport">
+          <button id="play" class="primary" disabled>播放</button>
+          <button id="restart" disabled>重播</button>
+          <label class="loop"><input id="loop" type="checkbox" disabled>循環播放</label>
+          <output id="clock" aria-label="目前播放時間">00:00.00 / 00:06.00</output>
+        </div>
+        <div class="timeline">
+          <label for="scrub">播放進度</label>
+          <input id="scrub" type="range" min="0" max="6" value="0" step="0.01" disabled>
+        </div>
+        <p class="keyboard-hint">預覽畫面取得焦點後：空白鍵播放／暫停，← → 前後 0.25 秒。</p>
+        <p id="status" class="status" role="status" aria-live="polite">正在準備示例。</p>
+      </section>
+
+      <aside class="comparison" aria-labelledby="comparison-title">
+        <p class="section-label">比較提案</p>
+        <h2 id="comparison-title">先看差異，再選方向</h2>
+        <p class="help">切換時會暫停並保留進度，方便比較同一瞬間。</p>
+        <div id="versions" class="versions" aria-label="切換試看提案"></div>
+        <div class="difference">
+          <h3>目前試看</h3>
+          <p id="difference"></p>
+        </div>
+        <p class="decision-note"><strong>試看不代表定案。</strong><br>看完後，回到對話告訴我喜歡哪個方向，或希望怎麼調整。</p>
+      </aside>
+    </div>
+    <footer>這是可重用的介面示例。實際專案會依當次要確認的問題調整內容。</footer>
+  </main>
+  <script src="demo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
